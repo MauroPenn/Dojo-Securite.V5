@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "project": "Dojo sécurité — repérage",
+  "coordinates": "normalisées entre 0 et 1, origine en haut à gauche",
+  "current": 0,
+  "photos": [
+    {
+      "id": "z3-p1",
+      "title": "Zone 3 – Photo 1",
+      "filename": "1000070560.jpg",
+      "width": 1152,
+      "height": 1536,
+      "marks": [
+        {
+          "id": "mxe8681wwzq0xp3",
+          "name": "flaque d'eau au sol: Risque de chute",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.52306,
+              0.7857,
+              0.74319,
+              0.93978
+            ]
+          },
+          "x": 0.63312,
+          "y": 0.86274
+        },
+        {
+          "id": "mxe86uy8a0ekr5z",
+          "name": "gants découpé: Risque de coupure",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.5608,
+              0.48695,
+              0.64675,
+              0.53727
+            ]
+          },
+          "x": 0.60377,
+          "y": 0.51211
+        },
+        {
+          "id": "mxe87f8ceg7jdx4",
+          "name": "ecouteur dans l'oreille gauche: Interdit, bouchons d'oreiles obligatoire",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.63836,
+              0.24167,
+              0.69916,
+              0.28884
+            ]
+          },
+          "x": 0.66876,
+          "y": 0.26526
+        },
+        {
+          "id": "mxe88fpgbrhpb79",
+          "name": "Manque bouchon d'oreilles ",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.5566,
+              0.24639,
+              0.62579,
+              0.29199
+            ]
+          },
+          "x": 0.59119,
+          "y": 0.26919
+        },
+        {
+          "id": "mxe88wsmym09mzk",
+          "name": "Manque flacon rince oeil",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.2652,
+              0.26368,
+              0.3826,
+              0.35016
+            ]
+          },
+          "x": 0.3239,
+          "y": 0.30692
+        },
+        {
+          "id": "mxe89cd85z3thgi",
+          "name": "tablette opérateur non OK: Veste opérateur en vrac",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.2652,
+              0.50897,
+              0.39937,
+              0.55928
+            ]
+          },
+          "x": 0.33228,
+          "y": 0.53412
+        },
+        {
+          "id": "mxe8ag219vsvc81",
+          "name": "Vis en vrac non OK",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.24843,
+              0.44765,
+              0.40147,
+              0.49324
+            ]
+          },
+          "x": 0.32495,
+          "y": 0.47045
+        },
+        {
+          "id": "mxe8b65uw4bvkrn",
+          "name": "Pièces au sol: Risque de chute",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.27149,
+              0.64576,
+              0.5,
+              0.73224
+            ]
+          },
+          "x": 0.38575,
+          "y": 0.689
+        },
+        {
+          "id": "mxe8droxr84n49q",
+          "name": "interdiction de retoucher une agrafe HS: Risque de coupures ",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.42243,
+              0.42092,
+              0.51677,
+              0.48695
+            ]
+          },
+          "x": 0.4696,
+          "y": 0.45393
+        }
+      ]
+    }
+  ]
+}
