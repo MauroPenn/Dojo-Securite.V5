@@ -1,0 +1,582 @@
+[
+  {
+    "id": "z3-d01",
+    "t": {
+      "fr": "Flaque d’eau au sol : risque de chute",
+      "en": "Water on the floor: slip and fall hazard",
+      "uk": "Калюжа води на підлозі: ризик падіння",
+      "dr": "آب روی زمین: خطر لغزش و افتادن"
+    },
+    "d": {
+      "fr": "Signaler la flaque et sécuriser la zone ; faire nettoyer le sol selon le standard du poste.",
+      "en": "Report the spill, secure the area and have the floor cleaned according to the workstation procedure.",
+      "uk": "Повідомте про калюжу, убезпечте ділянку та організуйте прибирання за правилами робочого місця.",
+      "dr": "آب ریخته‌شده را گزارش دهید، ساحه را ایمن کنید و طبق دستورالعمل محل کار زمین را پاک کنید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.52306,
+          0.7857,
+          0.74319,
+          0.93978
+        ]
+      }
+    ],
+    "x": 0.63312,
+    "y": 0.86274,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.63312,
+        "y": 0.86274,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.52306,
+              0.7857,
+              0.74319,
+              0.93978
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d02",
+    "t": {
+      "fr": "Gants découpés : risque de coupure",
+      "en": "Cut gloves: laceration hazard",
+      "uk": "Обрізані рукавички: ризик порізу",
+      "dr": "دستکش‌های بریده‌شده: خطر بریدگی"
+    },
+    "d": {
+      "fr": "Ne pas utiliser de gants modifiés ou abîmés. Porter les gants conformes au poste.",
+      "en": "Do not use modified or damaged gloves. Wear the required gloves.",
+      "uk": "Не використовуйте змінені або пошкоджені рукавички. Носіть передбачені рукавички.",
+      "dr": "از دستکش‌های تغییر یافته یا آسیب‌دیده استفاده نکنید. دستکش مناسب محل کار را بپوشید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.5608,
+          0.48695,
+          0.64675,
+          0.53727
+        ]
+      }
+    ],
+    "x": 0.60377,
+    "y": 0.51211,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.60377,
+        "y": 0.51211,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.5608,
+              0.48695,
+              0.64675,
+              0.53727
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d03",
+    "t": {
+      "fr": "Présence d’un écouteur dans l’oreille gauche : port interdit",
+      "en": "Earbud in left ear: prohibited",
+      "uk": "Навушник у лівому вусі: носіння заборонено",
+      "dr": "گوشی در گوش چپ: استفاده ممنوع است"
+    },
+    "d": {
+      "fr": "Le port d’écouteurs est interdit. Porter les bouchons d’oreilles obligatoires au poste.",
+      "en": "Earbuds are prohibited. Wear the required hearing protection.",
+      "uk": "Носіння навушників заборонено. Використовуйте обов’язкові беруші.",
+      "dr": "استفاده از گوشی ممنوع است. از محافظ شنوایی الزامی محل کار استفاده کنید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.63836,
+          0.24167,
+          0.69916,
+          0.28884
+        ]
+      }
+    ],
+    "x": 0.66876,
+    "y": 0.26526,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.66876,
+        "y": 0.26526,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.63836,
+              0.24167,
+              0.69916,
+              0.28884
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d04",
+    "t": {
+      "fr": "Absence de bouchon d’oreille",
+      "en": "Missing earplug",
+      "uk": "Відсутня беруша",
+      "dr": "نبود محافظ گوش"
+    },
+    "d": {
+      "fr": "Porter les bouchons d’oreilles requis pour protéger l’audition.",
+      "en": "Wear the required earplugs to protect your hearing.",
+      "uk": "Носіть необхідні беруші для захисту слуху.",
+      "dr": "برای حفاظت شنوایی از محافظ گوش الزامی استفاده کنید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.5566,
+          0.24639,
+          0.62579,
+          0.29199
+        ]
+      }
+    ],
+    "x": 0.59119,
+    "y": 0.26919,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.59119,
+        "y": 0.26919,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.5566,
+              0.24639,
+              0.62579,
+              0.29199
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d05",
+    "t": {
+      "fr": "Absence de flacon rince-œil",
+      "en": "Missing eyewash bottle",
+      "uk": "Відсутній флакон для промивання очей",
+      "dr": "نبود بطری شستشوی چشم"
+    },
+    "d": {
+      "fr": "Vérifier la disponibilité du flacon rince-œil et signaler son absence.",
+      "en": "Check that the eyewash bottle is available and report if missing.",
+      "uk": "Перевірте наявність флакона для промивання очей і повідомте про його відсутність.",
+      "dr": "موجود بودن بطری شستشوی چشم را بررسی کرده و نبود آن را گزارش دهید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.2652,
+          0.26368,
+          0.3826,
+          0.35016
+        ]
+      }
+    ],
+    "x": 0.3239,
+    "y": 0.30692,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.3239,
+        "y": 0.30692,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.2652,
+              0.26368,
+              0.3826,
+              0.35016
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d06",
+    "t": {
+      "fr": "Non-respect du 5S : veste opérateur en vrac",
+      "en": "5S violation: operator jacket left untidy",
+      "uk": "Порушення 5S: куртка працівника лежить безладно",
+      "dr": "عدم رعایت 5S: جاکت کارگر نامرتب رها شده"
+    },
+    "d": {
+      "fr": "Ranger la veste à l’emplacement prévu et garder la tablette opérateur dégagée.",
+      "en": "Store the jacket in its designated place and keep the work shelf clear.",
+      "uk": "Зберігайте куртку у визначеному місці та тримайте робочу полицю вільною.",
+      "dr": "جاکت را در محل تعیین‌شده بگذارید و سطح کار را خالی نگه دارید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.2652,
+          0.50897,
+          0.39937,
+          0.55928
+        ]
+      }
+    ],
+    "x": 0.33228,
+    "y": 0.53412,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.33228,
+        "y": 0.53412,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.2652,
+              0.50897,
+              0.39937,
+              0.55928
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d07",
+    "t": {
+      "fr": "Non-respect du 5S : vis en vrac sur la tablette opérateur",
+      "en": "5S violation: loose screws on the work shelf",
+      "uk": "Порушення 5S: розсипані гвинти на робочій полиці",
+      "dr": "عدم رعایت 5S: پیچ‌های پراکنده روی سطح کار"
+    },
+    "d": {
+      "fr": "Ranger les vis dans les contenants prévus et maintenir la tablette propre.",
+      "en": "Store screws in the designated containers and keep the shelf clean.",
+      "uk": "Зберігайте гвинти у відповідних контейнерах і тримайте полицю чистою.",
+      "dr": "پیچ‌ها را در ظرف‌های تعیین‌شده بگذارید و سطح کار را پاک نگه دارید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.24843,
+          0.44765,
+          0.40147,
+          0.49324
+        ]
+      }
+    ],
+    "x": 0.32495,
+    "y": 0.47045,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.32495,
+        "y": 0.47045,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.24843,
+              0.44765,
+              0.40147,
+              0.49324
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d08",
+    "t": {
+      "fr": "Pièces au sol : risque de chute",
+      "en": "Parts on the floor: trip and fall hazard",
+      "uk": "Деталі на підлозі: ризик падіння",
+      "dr": "قطعات روی زمین: خطر زمین خوردن"
+    },
+    "d": {
+      "fr": "Garder les passages dégagés et ranger les pièces conformément au standard.",
+      "en": "Keep walkways clear and store parts according to the procedure.",
+      "uk": "Тримайте проходи вільними та зберігайте деталі за встановленими правилами.",
+      "dr": "مسیرهای عبور را خالی نگه دارید و قطعات را مطابق دستورالعمل مرتب کنید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.27149,
+          0.64576,
+          0.5,
+          0.73224
+        ]
+      }
+    ],
+    "x": 0.38575,
+    "y": 0.689,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.38575,
+        "y": 0.689,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.27149,
+              0.64576,
+              0.5,
+              0.73224
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d09",
+    "t": {
+      "fr": "Interdiction de retoucher une agrafe HS : risque de coupure",
+      "en": "Do not rework a defective clip: laceration hazard",
+      "uk": "Заборонено доопрацьовувати несправну скобу: ризик порізу",
+      "dr": "ترمیم گیره خراب ممنوع است: خطر بریدگی"
+    },
+    "d": {
+      "fr": "Ne pas retoucher une agrafe défectueuse. Signaler l’anomalie et suivre la procédure du poste.",
+      "en": "Do not rework a defective clip. Report the issue and follow the workstation procedure.",
+      "uk": "Не доопрацьовуйте несправну скобу. Повідомте про дефект і дотримуйтеся процедури.",
+      "dr": "گیره خراب را ترمیم نکنید. مشکل را گزارش دهید و دستورالعمل محل کار را رعایت کنید."
+    },
+    "photo": 0,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.42243,
+          0.42092,
+          0.51677,
+          0.48695
+        ]
+      }
+    ],
+    "x": 0.4696,
+    "y": 0.45393,
+    "locations": [
+      {
+        "photo": 0,
+        "x": 0.4696,
+        "y": 0.45393,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.42243,
+              0.42092,
+              0.51677,
+              0.48695
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d10",
+    "t": {
+      "fr": "Porte nue : risque de coupure",
+      "en": "Bare door panel: cut hazard",
+      "uk": "Необшиті двері: ризик порізів",
+      "dr": "دروازه بدون پوشش: خطر بریدگی"
+    },
+    "d": {
+      "fr": "Porter impérativement les gants anticoupure prévus au poste.",
+      "en": "Wear the cut-resistant gloves required at the workstation.",
+      "uk": "Обов’язково носити передбачені на робочому місці рукавички із захистом від порізів.",
+      "dr": "حتماً دستکش‌های ضد برش تعیین‌شده برای محل کار را بپوشید."
+    },
+    "photo": 1,
+    "x": 0.85,
+    "y": 0.49967,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.77933,
+          0.321,
+          0.92067,
+          0.67833
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "photo": 1,
+        "x": 0.85,
+        "y": 0.49967,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.77933,
+              0.321,
+              0.92067,
+              0.67833
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d11",
+    "t": {
+      "fr": "Risque de chute en descendant du véhicule",
+      "en": "Fall hazard when exiting the vehicle",
+      "uk": "Ризик падіння під час виходу з автомобіля",
+      "dr": "خطر افتادن هنگام پایین شدن از موتر"
+    },
+    "d": {
+      "fr": "Descendre du véhicule en respectant le mode opératoire de sécurité du poste.",
+      "en": "Exit the vehicle following the workstation safety procedure.",
+      "uk": "Виходити з автомобіля відповідно до правил безпеки робочого місця.",
+      "dr": "هنگام پایین شدن از موتر، روش ایمنی محل کار را رعایت کنید."
+    },
+    "photo": 1,
+    "x": 0.508,
+    "y": 0.72278,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.46333,
+          0.65878,
+          0.55267,
+          0.78678
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "photo": 1,
+        "x": 0.508,
+        "y": 0.72278,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.46333,
+              0.65878,
+              0.55267,
+              0.78678
+            ]
+          }
+        ]
+      },
+      {
+        "photo": 1,
+        "x": 0.69467,
+        "y": 0.65522,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.658,
+              0.609,
+              0.73133,
+              0.70144
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z3-d12",
+    "t": {
+      "fr": "Pièces au sol : risque de chute en descendant du véhicule",
+      "en": "Parts on the floor: fall hazard when exiting the vehicle",
+      "uk": "Деталі на підлозі: ризик падіння під час виходу з автомобіля",
+      "dr": "قطعات روی زمین: خطر افتادن هنگام پایین شدن از موتر"
+    },
+    "d": {
+      "fr": "Retirer les pièces au sol et maintenir la zone de descente dégagée selon le standard du poste.",
+      "en": "Remove the parts from the floor and keep the exit area clear according to the workstation standard.",
+      "uk": "Прибрати деталі з підлоги й тримати зону виходу вільною згідно зі стандартом робочого місця.",
+      "dr": "قطعات را از زمین جمع کنید و محل پایین شدن را مطابق معیار محل کار خالی نگه دارید."
+    },
+    "photo": 1,
+    "x": 0.54534,
+    "y": 0.83833,
+    "shapes": [
+      {
+        "kind": "rect",
+        "v": [
+          0.45,
+          0.79033,
+          0.64067,
+          0.88633
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "photo": 1,
+        "x": 0.54534,
+        "y": 0.83833,
+        "shapes": [
+          {
+            "kind": "rect",
+            "v": [
+              0.45,
+              0.79033,
+              0.64067,
+              0.88633
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

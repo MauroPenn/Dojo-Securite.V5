@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "project": "Dojo sécurité — repérage",
+  "coordinates": "normalisées entre 0 et 1, origine en haut à gauche",
+  "current": 0,
+  "photos": [
+    {
+      "id": "z3-p2",
+      "title": "Zone 3 – Photo 2",
+      "filename": "1000070615.jpg",
+      "width": 1536,
+      "height": 1152,
+      "marks": [
+        {
+          "id": "mxeg07ajww5t00r",
+          "name": "Risque de coupure: porte nu impératif de porter les gants anti coupures ",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.77933,
+              0.321,
+              0.92067,
+              0.67833
+            ]
+          },
+          "x": 0.85,
+          "y": 0.49967
+        },
+        {
+          "id": "mxeg0ysmnqg19z3",
+          "name": "",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.46333,
+              0.65878,
+              0.55267,
+              0.78678
+            ]
+          },
+          "x": 0.508,
+          "y": 0.72278
+        },
+        {
+          "id": "mxeg11canrodyjk",
+          "name": "Risque de chute en descendant du véhicule",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.658,
+              0.609,
+              0.73133,
+              0.70144
+            ]
+          },
+          "x": 0.69467,
+          "y": 0.65522
+        },
+        {
+          "id": "mxeg1v2bjw4hken",
+          "name": "Pièces au sol: Risque de chute de l'opérateur lorsqu'il descend du véhicule",
+          "shape": {
+            "kind": "rect",
+            "v": [
+              0.45,
+              0.79033,
+              0.64067,
+              0.88633
+            ]
+          },
+          "x": 0.54534,
+          "y": 0.83833
+        }
+      ]
+    }
+  ]
+}
